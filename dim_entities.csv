@@ -1,0 +1,31 @@
+entity_id,entity_name,country_code,country_name,region,entity_type,statutory_tax_rate_pct,parent_entity_id
+ENT0001,GlobalCorp United States Ltd,US,United States,North America,Parent HQ,21.0,
+ENT0002,GlobalCorp Germany Ltd,DE,Germany,Europe,Subsidiary,15.0,ENT0001
+ENT0003,GlobalCorp United Kingdom Ltd,GB,United Kingdom,Europe,Subsidiary,19.0,ENT0001
+ENT0004,GlobalCorp Singapore Ltd,SG,Singapore,Asia,Subsidiary,17.0,ENT0001
+ENT0005,GlobalCorp Ireland Ltd,IE,Ireland,Europe,Subsidiary,12.5,ENT0001
+ENT0006,GlobalCorp Netherlands Ltd,NL,Netherlands,Europe,Subsidiary,25.8,ENT0001
+ENT0007,GlobalCorp Switzerland Ltd,CH,Switzerland,Europe,Subsidiary,8.5,ENT0001
+ENT0008,GlobalCorp India Ltd,IN,India,Asia,Subsidiary,25.17,ENT0001
+ENT0009,GlobalCorp Japan Ltd,JP,Japan,Asia,Subsidiary,23.2,ENT0001
+ENT0010,GlobalCorp Australia Ltd,AU,Australia,Asia Pacific,Subsidiary,30.0,ENT0001
+ENT0011,GlobalCorp Brazil Ltd,BR,Brazil,Latin America,Subsidiary,34.0,ENT0001
+ENT0012,GlobalCorp Canada Ltd,CA,Canada,North America,Subsidiary,26.5,ENT0001
+ENT0013,GlobalCorp France Ltd,FR,France,Europe,Subsidiary,25.0,ENT0001
+ENT0014,GlobalCorp China Ltd,CN,China,Asia,Subsidiary,25.0,ENT0001
+ENT0015,GlobalCorp Mexico Ltd,MX,Mexico,Latin America,Subsidiary,30.0,ENT0001
+ENT0016,GlobalCorp South Africa Ltd,ZA,South Africa,Africa,Subsidiary,27.0,ENT0001
+ENT0017,GlobalCorp UAE Ltd,AE,UAE,Middle East,Subsidiary,9.0,ENT0001
+ENT0018,GlobalCorp Luxembourg Ltd,LU,Luxembourg,Europe,Subsidiary,17.0,ENT0001
+ENT0019,GlobalCorp Cayman Islands Ltd,KY,Cayman Islands,Offshore,Subsidiary,0.0,ENT0001
+ENT0020,GlobalCorp Bermuda Ltd,BM,Bermuda,Offshore,Subsidiary,0.0,ENT0001
+ENT0021,GlobalCorp United States Holdings 21,US,United States,North America,Sub-Subsidiary,21.0,ENT0005
+ENT0022,GlobalCorp India Holdings 22,IN,India,Asia,Sub-Subsidiary,25.17,ENT0010
+ENT0023,GlobalCorp Ireland Holdings 23,IE,Ireland,Europe,Sub-Subsidiary,12.5,ENT0009
+ENT0024,GlobalCorp Luxembourg Holdings 24,LU,Luxembourg,Europe,Sub-Subsidiary,17.0,ENT0005
+ENT0025,GlobalCorp Cayman Islands Holdings 25,KY,Cayman Islands,Offshore,Sub-Subsidiary,0.0,ENT0004
+ENT0026,GlobalCorp Germany Holdings 26,DE,Germany,Europe,Sub-Subsidiary,15.0,ENT0015
+ENT0027,GlobalCorp United Kingdom Holdings 27,GB,United Kingdom,Europe,Sub-Subsidiary,19.0,ENT0002
+ENT0028,GlobalCorp India Holdings 28,IN,India,Asia,Sub-Subsidiary,25.17,ENT0008
+ENT0029,GlobalCorp Bermuda Holdings 29,BM,Bermuda,Offshore,Sub-Subsidiary,0.0,ENT0018
+ENT0030,GlobalCorp Luxembourg Holdings 30,LU,Luxembourg,Europe,Sub-Subsidiary,17.0,ENT0002
